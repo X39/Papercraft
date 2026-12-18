@@ -1,6 +1,6 @@
 ***Note for [NuGet.org](https://www.nuget.org/packages/X39.Solutions.PdfTemplate):***
 *This README is intentionally short. For the full template-author documentation, use the
-[GitHub Pages user manual](https://x39.github.io/X39.Solutions.PdfTemplate/manual/).*
+[GitHub Pages user manual](https://x39.github.io/Papercraft/manual/).*
 
 ![A sample output for reference](https://raw.githubusercontent.com/X39/X39.Solutions.PdfTemplate/master/.github/media/sample.png)
 
@@ -20,7 +20,7 @@ new code can start using `services.AddPapercraft()`, `Papercraft` and `Papercraf
 ## User Manual
 
 Template authors should start with the
-[GitHub Pages user manual](https://x39.github.io/X39.Solutions.PdfTemplate/manual/).
+[GitHub Pages user manual](https://x39.github.io/Papercraft/manual/).
 The manual explains document structure, template data, layout, controls, transformers,
 complete examples and troubleshooting from the perspective of people who edit XML templates.
 The Pages site includes a persistent manual table of contents so chapters can be reached
@@ -28,15 +28,15 @@ without returning to the landing page.
 
 Useful manual entry points:
 
-- [First document](https://x39.github.io/X39.Solutions.PdfTemplate/manual/first-document.html)
-- [Template data](https://x39.github.io/X39.Solutions.PdfTemplate/manual/template-data.html)
-- [Layout fundamentals](https://x39.github.io/X39.Solutions.PdfTemplate/manual/layout-fundamentals.html)
-- [Quick reference](https://x39.github.io/X39.Solutions.PdfTemplate/manual/quick-reference.html)
-- [Controls](https://x39.github.io/X39.Solutions.PdfTemplate/manual/controls.html)
-- [Template language](https://x39.github.io/X39.Solutions.PdfTemplate/manual/template-language.html)
-- [Complete examples](https://x39.github.io/X39.Solutions.PdfTemplate/manual/complete-examples.html)
-- [Developer integration appendix](https://x39.github.io/X39.Solutions.PdfTemplate/manual/developer-integration.html)
-- [Renderer backends](https://x39.github.io/X39.Solutions.PdfTemplate/manual/render-backends.html)
+- [First document](https://x39.github.io/Papercraft/manual/first-document.html)
+- [Template data](https://x39.github.io/Papercraft/manual/template-data.html)
+- [Layout fundamentals](https://x39.github.io/Papercraft/manual/layout-fundamentals.html)
+- [Quick reference](https://x39.github.io/Papercraft/manual/quick-reference.html)
+- [Controls](https://x39.github.io/Papercraft/manual/controls.html)
+- [Template language](https://x39.github.io/Papercraft/manual/template-language.html)
+- [Complete examples](https://x39.github.io/Papercraft/manual/complete-examples.html)
+- [Developer integration appendix](https://x39.github.io/Papercraft/manual/developer-integration.html)
+- [Renderer backends](https://x39.github.io/Papercraft/manual/render-backends.html)
 
 ## Requirements
 
@@ -112,9 +112,9 @@ Templates are XML documents:
 ```
 
 For template-author guidance, use the
-[manual](https://x39.github.io/X39.Solutions.PdfTemplate/manual/).
+[manual](https://x39.github.io/Papercraft/manual/).
 For application setup, use the
-[developer integration appendix](https://x39.github.io/X39.Solutions.PdfTemplate/manual/developer-integration.html).
+[developer integration appendix](https://x39.github.io/Papercraft/manual/developer-integration.html).
 
 ## Generate a PDF With Papercraft
 
@@ -161,7 +161,7 @@ await generator.GeneratePdfAsync(output, reader, CultureInfo.CurrentUICulture);
 call sites before changing their service setup.
 
 Common extension points are documented in the
-[developer integration appendix](https://x39.github.io/X39.Solutions.PdfTemplate/manual/developer-integration.html):
+[developer integration appendix](https://x39.github.io/Papercraft/manual/developer-integration.html):
 
 - Set template variables with `generator.TemplateData.SetVariable("Name", value)`.
 - Diagnose generated template structure with `RenderTarget.LoweredXml` and `PapercraftRenderResult.ReadText()`.
